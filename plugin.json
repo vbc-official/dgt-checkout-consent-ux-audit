@@ -1,0 +1,17 @@
+{
+  "name": "dgt-checkout-consent-ux-audit",
+  "displayName": "Kiểm chuẩn giao diện rà soát đơn hàng và checkbox đồng ý Điều 12",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dgt-checkout-consent-ux-audit",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Kiểm chuẩn giao diện rà soát đơn hàng và checkbox đồng ý Điều 12 - Kiểm tra toàn diện giao diện trang thanh toán (Checkout UX) trên website/app TMĐT nhằm | AI Skill Luật Số & Dữ liệu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill dgt-checkout-consent-ux-audit cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho dgt-checkout-consent-ux-audit"
+  ]
+}
